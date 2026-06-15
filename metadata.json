@@ -1,0 +1,6 @@
+{
+  "name": "Delícias da Gabi Doceria",
+  "description": "Website premium, moderno e sofisticado para a doceria Delícias da Gabi Doceria de Itapetininga / SP, com cardápio interativo, galeria de fotos, avaliações, diferenciais e contato para encomendas via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
